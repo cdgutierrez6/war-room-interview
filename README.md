@@ -31,4 +31,13 @@ cd src && npm i marked @fontsource/fraunces && node parse.js && node build.js
 Sitio estático — Vercel sirve `index.html` en la raíz. `vercel --prod`.
 
 ---
+
+## Support & License / Apoyo y Licencia
+
+Recurso gratuito y autocontenido (169 preguntas reales + flashcards + Ctrl-K). Si te ayudó a preparar tu entrevista:
+
+- **GitHub Sponsors:** [Sponsor `@cdgutierrez6`](https://github.com/sponsors/cdgutierrez6)
+- **License:** MIT — see [LICENSE](LICENSE).
+
+---
 Generado con Claude Code · investigación multi-agente (21 agentes).
